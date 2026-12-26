@@ -1,5 +1,7 @@
 # octopin-mcp
 
+[![octopin-mcp MCP server](https://glama.ai/mcp/servers/Solonnikov/octopin-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Solonnikov/octopin-mcp)
+
 An MCP server for [Octopin](https://octopin.app), the IPFS pinning service. It lets Claude, Cursor, VS Code, Windsurf and other AI assistants upload files and folders from your computer to IPFS, keep them pinned, and hand you back the CID and a public link.
 
 Ask your assistant things like:
