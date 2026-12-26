@@ -1,0 +1,60 @@
+{
+  "name": "octopin-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Octopin: let Claude, Cursor and other AI assistants upload and pin files to IPFS.",
+  "license": "MIT",
+  "mcpName": "io.github.Solonnikov/octopin-mcp",
+  "type": "module",
+  "bin": {
+    "octopin-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "homepage": "https://octopin.app/docs/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Solonnikov/octopin-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Solonnikov/octopin-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ipfs",
+    "pinning",
+    "octopin",
+    "claude",
+    "cursor"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json && chmod +x dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src",
+    "prepublishOnly": "npm run lint && npm run typecheck && npm test && npm run build",
+    "e2e": "npm run build && node scripts/e2e.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@types/node": "^22.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.6.7"
+  }
+}
