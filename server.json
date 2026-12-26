@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Solonnikov/octopin-mcp",
+  "title": "Octopin",
+  "description": "Upload files and folders to IPFS and keep them pinned with Octopin. Hosted or local.",
+  "websiteUrl": "https://octopin.app/docs/mcp",
+  "repository": {
+    "url": "https://github.com/Solonnikov/octopin-mcp",
+    "source": "github",
+    "id": "1512510929"
+  },
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.octopin.app/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "octopin-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "OCTOPIN_API_KEY",
+          "description": "Octopin API key (starts with opk_), created at https://octopin.app/app/settings",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
